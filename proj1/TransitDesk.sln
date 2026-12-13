@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TransitDesk.Core", "TransitDesk.Core\TransitDesk.Core.csproj", "{5E6F8D43-36C1-4D8C-8E50-687920A6EF59}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TransitDesk.Web", "TransitDesk.Web\TransitDesk.Web.csproj", "{0DE6AF3E-7D8F-456F-8A7C-B1F8ED0AD410}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TransitDesk.Tests", "TransitDesk.Tests\TransitDesk.Tests.csproj", "{0ABA919E-5580-455B-AE4B-851D036A7B43}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5E6F8D43-36C1-4D8C-8E50-687920A6EF59}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5E6F8D43-36C1-4D8C-8E50-687920A6EF59}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5E6F8D43-36C1-4D8C-8E50-687920A6EF59}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5E6F8D43-36C1-4D8C-8E50-687920A6EF59}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0DE6AF3E-7D8F-456F-8A7C-B1F8ED0AD410}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0DE6AF3E-7D8F-456F-8A7C-B1F8ED0AD410}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0DE6AF3E-7D8F-456F-8A7C-B1F8ED0AD410}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0DE6AF3E-7D8F-456F-8A7C-B1F8ED0AD410}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0ABA919E-5580-455B-AE4B-851D036A7B43}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0ABA919E-5580-455B-AE4B-851D036A7B43}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0ABA919E-5580-455B-AE4B-851D036A7B43}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0ABA919E-5580-455B-AE4B-851D036A7B43}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,24 @@
+$kind: http-request
+url: "{{baseUrl}}/books/{{bookId}}"
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "author": "Stanisław Lem",
+      "title": "Cyberiada (wydanie II)",
+      "price": 40,
+      "keywords": [
+        "science fiction"
+      ]
+    }
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test("status 200", () => pm.response.to.have.status(200));
+      pm.test("cena zmieniona", () => pm.expect(pm.response.json().price).to.eql(40));
+      pm.test("domyślne wydawnictwo", () => pm.expect(pm.response.json().publisher).to.eql("unknown"));
+    language: text/javascript
+order: 5000

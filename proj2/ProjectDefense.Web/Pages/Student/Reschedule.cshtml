@@ -1,0 +1,22 @@
+@page
+@model ProjectDefense.Web.Pages.Student.RescheduleModel
+@{
+    ViewData["Title"] = SharedLocalizer["Reschedule"];
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<p>@SharedLocalizer["CurrentSlot"]: <strong>@Model.CurrentSlotLabel</strong></p>
+
+<form method="post" class="col-md-8">
+    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+    <div class="mb-3">
+        <label asp-for="NewSlotId" class="form-label"></label>
+        <select asp-for="NewSlotId" asp-items="Model.SlotOptions" class="form-select">
+            <option value="">@SharedLocalizer["SelectSlot"]</option>
+        </select>
+        <span asp-validation-for="NewSlotId" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">@SharedLocalizer["Reschedule"]</button>
+    <a asp-page="./Index" class="btn btn-link">@SharedLocalizer["BackToList"]</a>
+</form>

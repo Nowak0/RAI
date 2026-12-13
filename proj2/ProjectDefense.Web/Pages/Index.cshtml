@@ -1,0 +1,20 @@
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = SharedLocalizer["Home"];
+}
+
+<div class="text-center">
+    <h1 class="display-5">@SharedLocalizer["Welcome"]</h1>
+    <p class="lead">@SharedLocalizer["WelcomeLead"]</p>
+
+    @if (User.IsInRole("Lecturer"))
+    {
+        <a class="btn btn-primary" asp-page="/Lecturer/Reservations/Index">@SharedLocalizer["Nav_Reservations"]</a>
+        <a class="btn btn-outline-primary" asp-page="/Lecturer/Availabilities/Create">@SharedLocalizer["Availability_Create"]</a>
+    }
+    @if (User.IsInRole("Student"))
+    {
+        <a class="btn btn-primary" asp-page="/Student/Index">@SharedLocalizer["Nav_MyDefense"]</a>
+    }
+</div>

@@ -1,0 +1,14 @@
+@model DepotFleetViewModel
+@{
+    ViewData["Title"] = $"Zajezdnia {Model.DepotName}";
+}
+
+<h1 class="display-5">Zajezdnia @Model.DepotName</h1>
+
+<nav class="nav nav-pills mb-3">
+    <a class="nav-link" asp-route="depot_fleet" asp-route-depotName="@Model.DepotName" asp-route-tractionType="">Wszystkie</a>
+    <a class="nav-link" asp-route="depot_fleet" asp-route-depotName="@Model.DepotName" asp-route-tractionType="@TractionType.Tram">Tramwaje</a>
+    <a class="nav-link" asp-route="depot_fleet" asp-route-depotName="@Model.DepotName" asp-route-tractionType="@TractionType.Bus">Autobusy</a>
+</nav>
+
+<partial name="_VehicleTable" model="Model.Vehicles" />

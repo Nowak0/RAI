@@ -1,0 +1,8 @@
+@model int
+@{
+    ViewData["Title"] = "Błąd";
+}
+
+<h1 class="display-5">@Model – Wystąpił błąd</h1>
+<p>Nie udało się obsłużyć żądania. Spróbuj ponownie później.</p>
+<a asp-controller="Home" asp-action="Index" class="btn btn-primary">Wróć na stronę główną</a>

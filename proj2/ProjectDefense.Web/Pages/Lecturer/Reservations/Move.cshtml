@@ -1,0 +1,27 @@
+@page "{id:int}"
+@model ProjectDefense.Web.Pages.Lecturer.Reservations.MoveModel
+@{
+    ViewData["Title"] = SharedLocalizer["MoveStudent"];
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<dl class="row">
+    <dt class="col-sm-3">@SharedLocalizer["Student"]</dt>
+    <dd class="col-sm-9">@Model.CurrentSlot.Student?.FullName (@Model.CurrentSlot.Student?.Email)</dd>
+    <dt class="col-sm-3">@SharedLocalizer["CurrentSlot"]</dt>
+    <dd class="col-sm-9">@Model.CurrentSlotLabel</dd>
+</dl>
+
+<form method="post" class="col-md-8">
+    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+    <div class="mb-3">
+        <label asp-for="NewSlotId" class="form-label"></label>
+        <select asp-for="NewSlotId" asp-items="Model.SlotOptions" class="form-select">
+            <option value="">@SharedLocalizer["SelectSlot"]</option>
+        </select>
+        <span asp-validation-for="NewSlotId" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">@SharedLocalizer["MoveStudent"]</button>
+    <a asp-page="./Index" class="btn btn-link">@SharedLocalizer["BackToList"]</a>
+</form>

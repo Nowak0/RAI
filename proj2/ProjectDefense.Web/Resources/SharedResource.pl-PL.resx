@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Home" xml:space="preserve">
+    <value>Strona główna</value>
+  </data>
+  <data name="Welcome" xml:space="preserve">
+    <value>System rezerwacji obron projektów</value>
+  </data>
+  <data name="WelcomeLead" xml:space="preserve">
+    <value>Zapisy studentów na obrony i oddawanie projektów w salach laboratoryjnych.</value>
+  </data>
+  <data name="Hello" xml:space="preserve">
+    <value>Witaj</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>Zaloguj</value>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>Wyloguj</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>Zarejestruj</value>
+  </data>
+  <data name="Nav_Rooms" xml:space="preserve">
+    <value>Sale</value>
+  </data>
+  <data name="Nav_Availabilities" xml:space="preserve">
+    <value>Dyżury</value>
+  </data>
+  <data name="Nav_Reservations" xml:space="preserve">
+    <value>Rezerwacje</value>
+  </data>
+  <data name="Nav_Block" xml:space="preserve">
+    <value>Blokada okresu</value>
+  </data>
+  <data name="Nav_Students" xml:space="preserve">
+    <value>Studenci</value>
+  </data>
+  <data name="Nav_Export" xml:space="preserve">
+    <value>Eksport</value>
+  </data>
+  <data name="Nav_MyDefense" xml:space="preserve">
+    <value>Moja obrona</value>
+  </data>
+  <data name="Availability_Create" xml:space="preserve">
+    <value>Nowe okno dostępności</value>
+  </data>
+  <data name="RequiredField" xml:space="preserve">
+    <value>Pole {0} jest wymagane.</value>
+  </data>
+  <data name="StringLengthField" xml:space="preserve">
+    <value>Pole {0} może mieć maksymalnie {1} znaków.</value>
+  </data>
+  <data name="RangeField" xml:space="preserve">
+    <value>Pole {0} musi mieścić się w zakresie od {1} do {2}.</value>
+  </data>
+  <data name="FullName" xml:space="preserve">
+    <value>Imię i nazwisko</value>
+  </data>
+  <data name="StudentIndexNumber" xml:space="preserve">
+    <value>Numer albumu</value>
+  </data>
+  <data name="IsBanned" xml:space="preserve">
+    <value>Zablokowany</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>E-mail</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Hasło</value>
+  </data>
+  <data name="Room" xml:space="preserve">
+    <value>Sala</value>
+  </data>
+  <data name="RoomName" xml:space="preserve">
+    <value>Nazwa sali</value>
+  </data>
+  <data name="RoomNumber" xml:space="preserve">
+    <value>Numer sali</value>
+  </data>
+  <data name="WorkstationsCount" xml:space="preserve">
+    <value>Liczba stanowisk</value>
+  </data>
+  <data name="Lecturer" xml:space="preserve">
+    <value>Prowadzący</value>
+  </data>
+  <data name="Student" xml:space="preserve">
+    <value>Student</value>
+  </data>
+  <data name="StartDate" xml:space="preserve">
+    <value>Data od</value>
+  </data>
+  <data name="EndDate" xml:space="preserve">
+    <value>Data do</value>
+  </data>
+  <data name="DailyStartTime" xml:space="preserve">
+    <value>Godzina od</value>
+  </data>
+  <data name="DailyEndTime" xml:space="preserve">
+    <value>Godzina do</value>
+  </data>
+  <data name="SlotDurationMinutes" xml:space="preserve">
+    <value>Długość slotu (min)</value>
+  </data>
+  <data name="StartTime" xml:space="preserve">
+    <value>Początek</value>
+  </data>
+  <data name="EndTime" xml:space="preserve">
+    <value>Koniec</value>
+  </data>
+  <data name="IsBlockedByLecturer" xml:space="preserve">
+    <value>Zablokowany przez prowadzącego</value>
+  </data>
+  <data name="Reason" xml:space="preserve">
+    <value>Powód</value>
+  </data>
+  <data name="BannedUntil" xml:space="preserve">
+    <value>Zablokowany do</value>
+  </data>
+  <data name="EmailAddressField" xml:space="preserve">
+    <value>Pole {0} nie zawiera poprawnego adresu e-mail.</value>
+  </data>
+  <data name="PasswordLength" xml:space="preserve">
+    <value>Pole {0} musi mieć od {2} do {1} znaków.</value>
+  </data>
+  <data name="PasswordMismatch" xml:space="preserve">
+    <value>Hasło i jego potwierdzenie nie są zgodne.</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>Potwierdź hasło</value>
+  </data>
+  <data name="Register_Subtitle" xml:space="preserve">
+    <value>Utwórz nowe konto studenta.</value>
+  </data>
+  <data name="BannedUntil_Hint" xml:space="preserve">
+    <value>Pozostaw puste dla blokady permanentnej.</value>
+  </data>
+  <data name="Rooms_Title" xml:space="preserve">
+    <value>Sale laboratoryjne</value>
+  </data>
+  <data name="Rooms_Create" xml:space="preserve">
+    <value>Dodaj salę</value>
+  </data>
+  <data name="Rooms_Edit" xml:space="preserve">
+    <value>Edytuj salę</value>
+  </data>
+  <data name="Rooms_Delete" xml:space="preserve">
+    <value>Usuń salę</value>
+  </data>
+  <data name="Rooms_Details" xml:space="preserve">
+    <value>Szczegóły sali</value>
+  </data>
+  <data name="ConfirmDelete" xml:space="preserve">
+    <value>Czy na pewno chcesz usunąć ten element?</value>
+  </data>
+  <data name="CreateNew" xml:space="preserve">
+    <value>Dodaj nowy</value>
+  </data>
+  <data name="Create" xml:space="preserve">
+    <value>Utwórz</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Edytuj</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Szczegóły</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Usuń</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Zapisz</value>
+  </data>
+  <data name="BackToList" xml:space="preserve">
+    <value>Powrót do listy</value>
+  </data>
+  <data name="Availabilities_Title" xml:space="preserve">
+    <value>Okna dostępności (dyżury)</value>
+  </data>
+  <data name="Availability_CreateHint" xml:space="preserve">
+    <value>System automatycznie podzieli każdy dzień z zakresu na sloty o podanej długości.</value>
+  </data>
+  <data name="Availability_Created" xml:space="preserve">
+    <value>Utworzono okno dostępności i wygenerowano {0} slotów.</value>
+  </data>
+  <data name="SlotsCount" xml:space="preserve">
+    <value>Liczba slotów</value>
+  </data>
+  <data name="SelectRoom" xml:space="preserve">
+    <value>-- Wybierz salę z listy --</value>
+  </data>
+  <data name="GenerateSlots" xml:space="preserve">
+    <value>Zapisz i wygeneruj sloty</value>
+  </data>
+  <data name="Reservations_Title" xml:space="preserve">
+    <value>Wszystkie rezerwacje</value>
+  </data>
+  <data name="AllRooms" xml:space="preserve">
+    <value>Wszystkie sale</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Status_Free" xml:space="preserve">
+    <value>Wolny</value>
+  </data>
+  <data name="Status_Reserved" xml:space="preserve">
+    <value>Zarezerwowany</value>
+  </data>
+  <data name="Status_Blocked" xml:space="preserve">
+    <value>Zablokowany</value>
+  </data>
+  <data name="Status_Past" xml:space="preserve">
+    <value>Archiwalny</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Filtruj</value>
+  </data>
+  <data name="Term" xml:space="preserve">
+    <value>Termin</value>
+  </data>
+  <data name="MoveStudent" xml:space="preserve">
+    <value>Przepisz na inny termin</value>
+  </data>
+  <data name="CancelReservation" xml:space="preserve">
+    <value>Anuluj rezerwację</value>
+  </data>
+  <data name="Unblock" xml:space="preserve">
+    <value>Odblokuj</value>
+  </data>
+  <data name="CurrentSlot" xml:space="preserve">
+    <value>Obecny termin</value>
+  </data>
+  <data name="NewSlot" xml:space="preserve">
+    <value>Nowy termin</value>
+  </data>
+  <data name="SelectSlot" xml:space="preserve">
+    <value>-- Wybierz wolny termin --</value>
+  </data>
+  <data name="TimeAbbrev" xml:space="preserve">
+    <value>godz.</value>
+  </data>
+  <data name="Reservation_Moved" xml:space="preserve">
+    <value>Student został przepisany na nowy termin.</value>
+  </data>
+  <data name="BlockFrom" xml:space="preserve">
+    <value>Blokuj od</value>
+  </data>
+  <data name="BlockTo" xml:space="preserve">
+    <value>Blokuj do</value>
+  </data>
+  <data name="BlockPeriod" xml:space="preserve">
+    <value>Zablokuj okres</value>
+  </data>
+  <data name="Block_Hint" xml:space="preserve">
+    <value>Wszystkie Twoje przyszłe sloty w tym okresie zostaną zablokowane, a przypisani studenci zwolnieni.</value>
+  </data>
+  <data name="Period_Blocked" xml:space="preserve">
+    <value>Okres został zablokowany.</value>
+  </data>
+  <data name="Ban" xml:space="preserve">
+    <value>Zablokuj studenta</value>
+  </data>
+  <data name="Unban" xml:space="preserve">
+    <value>Odblokuj</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Tak</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>Nie</value>
+  </data>
+  <data name="Student_Banned" xml:space="preserve">
+    <value>Student został zablokowany.</value>
+  </data>
+  <data name="Student_Unbanned" xml:space="preserve">
+    <value>Blokada studenta została zdjęta.</value>
+  </data>
+  <data name="Error_SlotDurationRange" xml:space="preserve">
+    <value>Długość slotu musi mieścić się w zakresie 5–180 minut.</value>
+  </data>
+  <data name="Error_EndDateBeforeStartDate" xml:space="preserve">
+    <value>Data końcowa nie może być wcześniejsza niż data początkowa.</value>
+  </data>
+  <data name="Error_DailyEndTooEarly" xml:space="preserve">
+    <value>Godzina końcowa musi być późniejsza od początkowej o co najmniej długość jednego slotu.</value>
+  </data>
+  <data name="Error_AvailabilityInPast" xml:space="preserve">
+    <value>Nie można definiować dostępności w przeszłości.</value>
+  </data>
+  <data name="Error_RoomNotFound" xml:space="preserve">
+    <value>Wybrana sala nie istnieje.</value>
+  </data>
+  <data name="Error_RoomConflict" xml:space="preserve">
+    <value>Ta sala jest już zajęta w podanym zakresie dat i godzin (konflikt z innym dyżurem).</value>
+  </data>
+  <data name="Error_NoSlotsGenerated" xml:space="preserve">
+    <value>Z podanego zakresu nie da się wygenerować żadnego przyszłego slotu.</value>
+  </data>
+  <data name="Error_RoomHasAvailabilities" xml:space="preserve">
+    <value>Nie można usunąć sali, do której przypisano okna dostępności.</value>
+  </data>
+  <data name="Error_StudentNotFound" xml:space="preserve">
+    <value>Nie znaleziono studenta o podanym adresie.</value>
+  </data>
+  <data name="Error_SlotNotFound" xml:space="preserve">
+    <value>Wskazany termin nie istnieje.</value>
+  </data>
+  <data name="Error_SlotInPast" xml:space="preserve">
+    <value>Termin już się odbył – zmiany w terminach archiwalnych są zablokowane.</value>
+  </data>
+  <data name="Error_SlotBlocked" xml:space="preserve">
+    <value>Termin jest zablokowany przez prowadzącego.</value>
+  </data>
+  <data name="Error_SlotTaken" xml:space="preserve">
+    <value>Termin jest już zajęty.</value>
+  </data>
+  <data name="Error_SlotNotReserved" xml:space="preserve">
+    <value>Ten termin nie jest zarezerwowany.</value>
+  </data>
+  <data name="Error_InvalidPeriod" xml:space="preserve">
+    <value>Koniec okresu musi być późniejszy niż jego początek.</value>
+  </data>
+  <data name="Error_NoSlotsInPeriod" xml:space="preserve">
+    <value>W podanym okresie nie ma żadnych Twoich przyszłych slotów.</value>
+  </data>
+  <data name="Status_All" xml:space="preserve">
+    <value>Wszystkie</value>
+  </data>
+  <data name="Reservation_Cancelled" xml:space="preserve">
+    <value>Rezerwacja została anulowana.</value>
+  </data>
+  <data name="Slot_Unblocked" xml:space="preserve">
+    <value>Slot został odblokowany.</value>
+  </data>
+  <data name="AvailableSlotsHeader" xml:space="preserve">
+    <value>Dostępne terminy obron</value>
+  </data>
+  <data name="Book" xml:space="preserve">
+    <value>Zarezerwuj</value>
+  </data>
+  <data name="Error_AlreadyHasReservation" xml:space="preserve">
+    <value>Masz już aktywną rezerwację. Możesz posiadać tylko jeden przyszły termin – użyj opcji „Zmień termin”.</value>
+  </data>
+  <data name="Error_NoActiveReservation" xml:space="preserve">
+    <value>Nie masz aktywnej rezerwacji.</value>
+  </data>
+  <data name="Error_StudentBanned" xml:space="preserve">
+    <value>Twoje konto jest zablokowane – nie możesz rezerwować terminów.</value>
+  </data>
+  <data name="MyReservation" xml:space="preserve">
+    <value>Moja rezerwacja</value>
+  </data>
+  <data name="NoAvailableSlots" xml:space="preserve">
+    <value>Brak wolnych terminów.</value>
+  </data>
+  <data name="NoReservation" xml:space="preserve">
+    <value>Nie masz aktywnej rezerwacji.</value>
+  </data>
+  <data name="Reschedule" xml:space="preserve">
+    <value>Zmień termin</value>
+  </data>
+  <data name="Reservation_Booked" xml:space="preserve">
+    <value>Termin został zarezerwowany.</value>
+  </data>
+  <data name="Reservation_Rescheduled" xml:space="preserve">
+    <value>Termin został zmieniony.</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Format pliku</value>
+  </data>
+  <data name="Download" xml:space="preserve">
+    <value>Pobierz</value>
+  </data>
+</root>

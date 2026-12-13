@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+    <data name="MenuHome" xml:space="preserve">
+    <value>Home</value>
+  </data>
+    <data name="MenuFleet" xml:space="preserve">
+    <value>Fleet</value>
+  </data>
+    <data name="MenuReportIncident" xml:space="preserve">
+    <value>Report incident</value>
+  </data>
+</root>

@@ -1,0 +1,15 @@
+@using System.Globalization
+@{
+    var currentCulture = CultureInfo.CurrentUICulture.Name;
+    var returnUrl = string.IsNullOrEmpty(Context.Request.Path) ? "/" : $"{Context.Request.PathBase}{Context.Request.Path}{Context.Request.QueryString}";
+}
+<ul class="navbar-nav me-2">
+    <li class="nav-item">
+        <a class="nav-link @(currentCulture == "pl-PL" ? "fw-bold text-primary" : "text-dark")"
+           href="/set-language?culture=pl-PL&returnUrl=@Uri.EscapeDataString(returnUrl)">PL</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link @(currentCulture == "en-US" ? "fw-bold text-primary" : "text-dark")"
+           href="/set-language?culture=en-US&returnUrl=@Uri.EscapeDataString(returnUrl)">EN</a>
+    </li>
+</ul>

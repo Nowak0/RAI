@@ -1,0 +1,48 @@
+@page
+@model ProjectDefense.Web.Pages.Lecturer.Rooms.IndexModel
+
+@{
+    ViewData["Title"] = SharedLocalizer["Rooms_Title"];
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<p>
+    <a asp-page="Create">@SharedLocalizer["CreateNew"]</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Room[0].Name)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Room[0].RoomNumber)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Room[0].WorkstationsCount)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.Room) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Name)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.RoomNumber)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.WorkstationsCount)
+            </td>
+            <td>
+                <a asp-page="./Edit" asp-route-id="@item.Id">@SharedLocalizer["Edit"]</a> |
+                <a asp-page="./Details" asp-route-id="@item.Id">@SharedLocalizer["Details"]</a> |
+                <a asp-page="./Delete" asp-route-id="@item.Id">@SharedLocalizer["Delete"]</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

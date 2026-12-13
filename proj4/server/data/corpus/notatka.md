@@ -1,0 +1,1 @@
+To nie jest plik .txt. Wzorzec go pominie.

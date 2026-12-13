@@ -1,0 +1,64 @@
+@page
+@model ProjectDefense.Web.Pages.Lecturer.Availabilities.CreateModel
+@{
+    ViewData["Title"] = SharedLocalizer["Availability_Create"];
+}
+
+<h1>@ViewData["Title"]</h1>
+<p class="text-muted">@SharedLocalizer["Availability_CreateHint"]</p>
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <div class="mb-3">
+                <label asp-for="Input.RoomId" class="form-label"></label>
+                <select asp-for="Input.RoomId" asp-items="Model.RoomOptions" class="form-select">
+                    <option value="">@SharedLocalizer["SelectRoom"]</option>
+                </select>
+                <span asp-validation-for="Input.RoomId" class="text-danger"></span>
+            </div>
+
+            <div class="row">
+                <div class="col mb-3">
+                    <label asp-for="Input.StartDate" class="form-label"></label>
+                    <input asp-for="Input.StartDate" class="form-control" />
+                    <span asp-validation-for="Input.StartDate" class="text-danger"></span>
+                </div>
+                <div class="col mb-3">
+                    <label asp-for="Input.EndDate" class="form-label"></label>
+                    <input asp-for="Input.EndDate" class="form-control" />
+                    <span asp-validation-for="Input.EndDate" class="text-danger"></span>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col mb-3">
+                    <label asp-for="Input.DailyStartTime" class="form-label"></label>
+                    <input asp-for="Input.DailyStartTime" class="form-control" />
+                    <span asp-validation-for="Input.DailyStartTime" class="text-danger"></span>
+                </div>
+                <div class="col mb-3">
+                    <label asp-for="Input.DailyEndTime" class="form-label"></label>
+                    <input asp-for="Input.DailyEndTime" class="form-control" />
+                    <span asp-validation-for="Input.DailyEndTime" class="text-danger"></span>
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Input.SlotDurationMinutes" class="form-label"></label>
+                <input asp-for="Input.SlotDurationMinutes" class="form-control" />
+                <span asp-validation-for="Input.SlotDurationMinutes" class="text-danger"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">@SharedLocalizer["GenerateSlots"]</button>
+            <a asp-page="./Index" class="btn btn-link">@SharedLocalizer["BackToList"]</a>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

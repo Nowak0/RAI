@@ -1,0 +1,2 @@
+$kind: collection
+description: Z1 (CRUD książek), Z2 (zliczanie słów), Z3 (OData). Uruchamiać w Collection Runner w podanej kolejności.

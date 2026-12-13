@@ -1,0 +1,51 @@
+@page
+@model ProjectDefense.Web.Pages.Lecturer.Students.IndexModel
+@{
+    ViewData["Title"] = SharedLocalizer["Nav_Students"];
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<table class="table table-striped align-middle">
+    <thead>
+        <tr>
+            <th>@SharedLocalizer["FullName"]</th>
+            <th>@SharedLocalizer["StudentIndexNumber"]</th>
+            <th>Email</th>
+            <th>@SharedLocalizer["IsBanned"]</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var student in Model.Students)
+        {
+            <tr>
+                <td>@student.FullName</td>
+                <td>@student.StudentIndexNumber</td>
+                <td>@student.Email</td>
+                <td>
+                    @if (student.IsBanned)
+                    {
+                        <span class="badge bg-danger">@SharedLocalizer["Yes"]</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-success">@SharedLocalizer["No"]</span>
+                    }
+                </td>
+                <td class="text-end">
+                    @if (student.IsBanned)
+                    {
+                        <form method="post" asp-page-handler="Unban" asp-route-id="@student.Id" class="d-inline">
+                            <button type="submit" class="btn btn-sm btn-outline-success">@SharedLocalizer["Unban"]</button>
+                        </form>
+                    }
+                    else
+                    {
+                        <a asp-page="./Ban" asp-route-id="@student.Id" class="btn btn-sm btn-danger">@SharedLocalizer["Ban"]</a>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

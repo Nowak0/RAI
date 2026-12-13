@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ztm-500: #e30613;
+  --color-ztm-600: #c00510;
+  --color-ztm-700: #9d0410;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+.leaflet-container {
+  font: inherit;
+}
+
+.leaflet-container img {
+  max-width: none;
+}
+
+.vehicle-icon,
+.tracked-vehicle-icon {
+  background: transparent;
+  border: none;
+}
+
+@keyframes tracked-pulse {
+  0% {
+    transform: scale(0.6);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(1.4);
+    opacity: 0;
+  }
+}

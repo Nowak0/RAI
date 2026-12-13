@@ -1,0 +1,9 @@
+# Use this workspace to collaborate
+workspace:
+  id: 932e8124-d36f-4340-808b-9b9af9da800f
+
+localResources:
+  collections:
+    - ../docs/postman/Projekt 4 – RAI
+  environments:
+    - ../docs/postman/Projekt 4 – lokalnie.environment.yaml

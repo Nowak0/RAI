@@ -1,0 +1,131 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "BooksOData/1.0.0": {
+        "dependencies": {
+          "Microsoft.AspNetCore.OData": "9.5.0"
+        },
+        "runtime": {
+          "BooksOData.dll": {}
+        }
+      },
+      "Microsoft.AspNetCore.OData/9.5.0": {
+        "dependencies": {
+          "Microsoft.OData.Core": "8.4.0",
+          "Microsoft.OData.Edm": "8.4.0",
+          "Microsoft.OData.ModelBuilder": "2.0.0",
+          "Microsoft.Spatial": "8.4.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.OData.dll": {
+            "assemblyVersion": "9.5.0.0",
+            "fileVersion": "9.5.0.50710"
+          }
+        }
+      },
+      "Microsoft.Bcl.AsyncInterfaces/8.0.0": {
+        "runtime": {
+          "lib/netstandard2.1/Microsoft.Bcl.AsyncInterfaces.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
+          }
+        }
+      },
+      "Microsoft.OData.Core/8.4.0": {
+        "dependencies": {
+          "Microsoft.Bcl.AsyncInterfaces": "8.0.0",
+          "Microsoft.OData.Edm": "8.4.0",
+          "Microsoft.Spatial": "8.4.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.OData.Core.dll": {
+            "assemblyVersion": "8.4.0.0",
+            "fileVersion": "8.4.0.60910"
+          }
+        }
+      },
+      "Microsoft.OData.Edm/8.4.0": {
+        "runtime": {
+          "lib/net8.0/Microsoft.OData.Edm.dll": {
+            "assemblyVersion": "8.4.0.0",
+            "fileVersion": "8.4.0.60910"
+          }
+        }
+      },
+      "Microsoft.OData.ModelBuilder/2.0.0": {
+        "dependencies": {
+          "Microsoft.OData.Edm": "8.4.0",
+          "Microsoft.Spatial": "8.4.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.OData.ModelBuilder.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.0.0.50819"
+          }
+        }
+      },
+      "Microsoft.Spatial/8.4.0": {
+        "runtime": {
+          "lib/net8.0/Microsoft.Spatial.dll": {
+            "assemblyVersion": "8.4.0.0",
+            "fileVersion": "8.4.0.60910"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BooksOData/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.AspNetCore.OData/9.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-e2Ua+NRq8/8RXlCw6Jzf9XSBYH3cs6W6eykvNGc7zBRcTGcc1QvfbN3mQW9ft6ioFFOvsFnfl1OcluXVE2AtAw==",
+      "path": "microsoft.aspnetcore.odata/9.5.0",
+      "hashPath": "microsoft.aspnetcore.odata.9.5.0.nupkg.sha512"
+    },
+    "Microsoft.Bcl.AsyncInterfaces/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3WA9q9yVqJp222P3x1wYIGDAkpjAku0TMUaaQV22g6L67AI0LdOIrVS7Ht2vJfLHGSPVuqN94vIr15qn+HEkHw==",
+      "path": "microsoft.bcl.asyncinterfaces/8.0.0",
+      "hashPath": "microsoft.bcl.asyncinterfaces.8.0.0.nupkg.sha512"
+    },
+    "Microsoft.OData.Core/8.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-gt/iiI1AJ7HyI2OZkw84lJxSedUxBdRqPUUlVrkObwolX4T278EBoYQ6ZdXgeb9hDwpUjFlGBYOlHnxnlXmpwQ==",
+      "path": "microsoft.odata.core/8.4.0",
+      "hashPath": "microsoft.odata.core.8.4.0.nupkg.sha512"
+    },
+    "Microsoft.OData.Edm/8.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-7tqryp5v/XQ/NIKck6lT6jZBAQonv/+N305Xc4uMdT6nQyq/J3hdvx/wvQAeaRe9RjA44MD3wRqN4wECfYTShA==",
+      "path": "microsoft.odata.edm/8.4.0",
+      "hashPath": "microsoft.odata.edm.8.4.0.nupkg.sha512"
+    },
+    "Microsoft.OData.ModelBuilder/2.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-QzySAMGhLCMyLNHSTIYKFjJXetoDeGkRS/7JEjm7eMJlyu1Qv4MfL1CXQFg2uijizNu2jQojT0mdCpawXbyv8Q==",
+      "path": "microsoft.odata.modelbuilder/2.0.0",
+      "hashPath": "microsoft.odata.modelbuilder.2.0.0.nupkg.sha512"
+    },
+    "Microsoft.Spatial/8.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-F/n0Bd8SHmMtCCaBngmeaopeALr9YuZn3ocWBsSKqDMmcOb8W8P1paSy7WPq1IRYQSK0SRlPWUCxxcRVjTFF7g==",
+      "path": "microsoft.spatial/8.4.0",
+      "hashPath": "microsoft.spatial.8.4.0.nupkg.sha512"
+    }
+  }
+}

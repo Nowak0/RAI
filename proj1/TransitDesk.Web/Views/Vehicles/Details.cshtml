@@ -1,0 +1,23 @@
+@model Vehicle
+@{
+    ViewData["Title"] = $"Pojazd {Model.SideNumber}";
+}
+
+<h1 class="display-5">Pojazd nr @Model.SideNumber</h1>
+
+<dl class="row">
+    <dt class="col-sm-3">Model</dt>
+    <dd class="col-sm-9">@Model.ModelName</dd>
+    <dt class="col-sm-3">Zajezdnia</dt>
+    <dd class="col-sm-9"><a asp-route="depot_fleet" asp-route-depotName="@Model.DepotName">@Model.DepotName</a></dd>
+    <dt class="col-sm-3">Trakcja</dt>
+    <dd class="col-sm-9">@Model.TractionType.GetDisplayName()</dd>
+    <dt class="col-sm-3">Rok produkcji</dt>
+    <dd class="col-sm-9">@Model.ProductionYear</dd>
+    <dt class="col-sm-3">Pojemność</dt>
+    <dd class="col-sm-9">@Model.Capacity</dd>
+    <dt class="col-sm-3">Niskopodłogowy</dt>
+    <dd class="col-sm-9">@(Model.IsLowFloor ? "Tak" : "Nie")</dd>
+    <dt class="col-sm-3">Status</dt>
+    <dd class="col-sm-9">@Model.ServiceStatus.GetDisplayName()</dd>
+</dl>

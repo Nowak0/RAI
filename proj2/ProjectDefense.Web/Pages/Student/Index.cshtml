@@ -1,0 +1,79 @@
+@page
+@model ProjectDefense.Web.Pages.Student.IndexModel
+@{
+    ViewData["Title"] = SharedLocalizer["Nav_MyDefense"];
+}
+
+<h1>@ViewData["Title"]</h1>
+
+@if (Model.IsBanned)
+{
+    <div class="alert alert-danger">@SharedLocalizer["Error_StudentBanned"]</div>
+}
+
+<div class="card mb-4">
+    <div class="card-body">
+        <h5 class="card-title">@SharedLocalizer["MyReservation"]</h5>
+        @if (Model.MyReservation is null)
+        {
+            <p class="card-text text-muted">@SharedLocalizer["NoReservation"]</p>
+        }
+        else
+        {
+            <p class="card-text fs-5">@Model.MyReservationLabel</p>
+            <a asp-page="./Reschedule" class="btn btn-outline-primary">@SharedLocalizer["Reschedule"]</a>
+            <form method="post" asp-page-handler="Cancel" asp-route-id="@Model.MyReservation.Id" class="d-inline">
+                <button type="submit" class="btn btn-warning">@SharedLocalizer["CancelReservation"]</button>
+            </form>
+        }
+    </div>
+</div>
+
+<h3>@SharedLocalizer["AvailableSlotsHeader"]</h3>
+
+<form method="get" class="row g-2 align-items-end mb-3">
+    <div class="col-md-4">
+        <select asp-for="RoomId" asp-items="Model.RoomOptions" class="form-select">
+            <option value="">@SharedLocalizer["AllRooms"]</option>
+        </select>
+    </div>
+    <div class="col-md-2">
+        <button type="submit" class="btn btn-secondary w-100">@SharedLocalizer["Filter"]</button>
+    </div>
+</form>
+
+@if (Model.AvailableSlots.Count == 0)
+{
+    <p class="text-muted">@SharedLocalizer["NoAvailableSlots"]</p>
+}
+else
+{
+    <table class="table table-sm table-striped align-middle">
+        <thead>
+            <tr>
+                <th>@SharedLocalizer["Room"]</th>
+                <th>@SharedLocalizer["Term"]</th>
+                <th>@SharedLocalizer["Lecturer"]</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var slot in Model.AvailableSlots)
+            {
+                <tr>
+                    <td>@slot.RoomName</td>
+                    <td>@slot.StartTime.ToString("ddd") @slot.StartTime.ToString("d"), @slot.StartTime.ToString("HH:mm")–@slot.EndTime.ToString("HH:mm")</td>
+                    <td>@slot.LecturerName</td>
+                    <td class="text-end">
+                        @if (Model.MyReservation is null && !Model.IsBanned)
+                        {
+                            <form method="post" asp-page-handler="Book" asp-route-id="@slot.SlotId" asp-route-roomId="@Model.RoomId" class="d-inline">
+                                <button type="submit" class="btn btn-sm btn-success">@SharedLocalizer["Book"]</button>
+                            </form>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

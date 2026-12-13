@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{baseUrl}}/word-count?directory={{corpusDir}}&pattern=*.txt"
+method: GET
+queryParams:
+  directory: "{{corpusDir}}"
+  pattern: "*.txt"
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test("status 200", () => pm.response.to.have.status(200));
+      pm.test("bez podkatalogów", () => pm.response.text().split("\n").forEach((line) => pm.expect(line).to.not.include("/")));
+    language: text/javascript
+order: 3000

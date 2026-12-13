@@ -1,0 +1,20 @@
+@model IReadOnlyList<Vehicle>
+@{
+    ViewData["Title"] = "Ewidencja floty";
+}
+
+@if (TempData["SuccessMessage"] is string successMessage)
+{
+    <div class="alert alert-success alert-dismissible fade show" role="alert">
+        @successMessage
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Zamknij"></button>
+    </div>
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Dodaj pojazd</a>
+</p>
+
+<partial name="_VehicleTable" model="Model" />

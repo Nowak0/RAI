@@ -1,0 +1,75 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = TransitDesk.Web
+build_property.RootNamespace = TransitDesk.Web
+build_property.ProjectDir = /Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Web/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = /Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Web
+build_property._RazorSourceGeneratorDebug = 
+
+[/Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Web/Views/Errors/Forbidden.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRXJyb3JzL0ZvcmJpZGRlbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Web/Views/Errors/NotFound.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRXJyb3JzL05vdEZvdW5kLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Web/Views/Errors/Status.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRXJyb3JzL1N0YXR1cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Web/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Web/Views/Incidents/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSW5jaWRlbnRzL0NyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Web/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Web/Views/Vehicles/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVmVoaWNsZXMvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Web/Views/Vehicles/DepotFleetList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVmVoaWNsZXMvRGVwb3RGbGVldExpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Web/Views/Vehicles/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVmVoaWNsZXMvRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Web/Views/Vehicles/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVmVoaWNsZXMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Web/Views/Vehicles/_VehicleTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVmVoaWNsZXMvX1ZlaGljbGVUYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Web/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Web/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Web/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-no590jzcqt

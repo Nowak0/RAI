@@ -1,0 +1,11 @@
+/Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Core/bin/Debug/net8.0/TransitDesk.Core.deps.json
+/Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Core/bin/Debug/net8.0/TransitDesk.Core.dll
+/Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Core/bin/Debug/net8.0/TransitDesk.Core.pdb
+/Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Core/obj/Debug/net8.0/TransitDesk.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Core/obj/Debug/net8.0/TransitDesk.Core.AssemblyInfoInputs.cache
+/Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Core/obj/Debug/net8.0/TransitDesk.Core.AssemblyInfo.cs
+/Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Core/obj/Debug/net8.0/TransitDesk.Core.csproj.CoreCompileInputs.cache
+/Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Core/obj/Debug/net8.0/TransitDesk.Core.dll
+/Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Core/obj/Debug/net8.0/refint/TransitDesk.Core.dll
+/Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Core/obj/Debug/net8.0/TransitDesk.Core.pdb
+/Users/nowako/Desktop/PG/sem 7/rai/proj1/TransitDesk.Core/obj/Debug/net8.0/ref/TransitDesk.Core.dll

@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "79wh9Y9id80=",
+  "success": true,
+  "projectFilePath": "/Users/nowako/Desktop/PG/sem 7/rai/proj4/odata/BooksOData.csproj",
+  "expectedPackageFiles": [
+    "/Users/nowako/.nuget/packages/microsoft.aspnetcore.odata/9.5.0/microsoft.aspnetcore.odata.9.5.0.nupkg.sha512",
+    "/Users/nowako/.nuget/packages/microsoft.bcl.asyncinterfaces/8.0.0/microsoft.bcl.asyncinterfaces.8.0.0.nupkg.sha512",
+    "/Users/nowako/.nuget/packages/microsoft.odata.core/8.4.0/microsoft.odata.core.8.4.0.nupkg.sha512",
+    "/Users/nowako/.nuget/packages/microsoft.odata.edm/8.4.0/microsoft.odata.edm.8.4.0.nupkg.sha512",
+    "/Users/nowako/.nuget/packages/microsoft.odata.modelbuilder/2.0.0/microsoft.odata.modelbuilder.2.0.0.nupkg.sha512",
+    "/Users/nowako/.nuget/packages/microsoft.spatial/8.4.0/microsoft.spatial.8.4.0.nupkg.sha512",
+    "/Users/nowako/.nuget/packages/system.componentmodel.annotations/4.6.0/system.componentmodel.annotations.4.6.0.nupkg.sha512"
+  ],
+  "logs": []
+}

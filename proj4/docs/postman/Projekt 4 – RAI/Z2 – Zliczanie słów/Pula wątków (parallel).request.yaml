@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{baseUrl}}/word-count?directory={{corpusDir}}&pattern=**/*.txt&mode=parallel"
+method: GET
+queryParams:
+  directory: "{{corpusDir}}"
+  pattern: "**/*.txt"
+  mode: parallel
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test("status 200", () => pm.response.to.have.status(200));
+      pm.test("text/plain", () => pm.expect(pm.response.headers.get("Content-Type")).to.include("text/plain"));
+      pm.test("każdy wiersz: plik - słowa - zdania", () => pm.response.text().split("\n").forEach((line) => pm.expect(line).to.match(/^.+ - \d+ słów - \d+ zdań$/)));
+    language: text/javascript
+order: 1000

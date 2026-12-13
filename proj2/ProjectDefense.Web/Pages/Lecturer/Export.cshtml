@@ -1,0 +1,30 @@
+@page
+@model ProjectDefense.Web.Pages.Lecturer.ExportModel
+@{
+    ViewData["Title"] = SharedLocalizer["Nav_Export"];
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<form method="get" class="col-md-6">
+    <input type="hidden" name="handler" value="Export" />
+    <div class="mb-3">
+        <label for="roomId" class="form-label">@SharedLocalizer["Room"]</label>
+        <select id="roomId" name="roomId" asp-items="Model.RoomOptions" class="form-select" required></select>
+    </div>
+    <div class="row">
+        <div class="col mb-3">
+            <label for="from" class="form-label">@SharedLocalizer["StartDate"]</label>
+            <input id="from" name="from" type="date" class="form-control" value="@Model.DefaultFrom.ToString("yyyy-MM-dd")" required />
+        </div>
+        <div class="col mb-3">
+            <label for="to" class="form-label">@SharedLocalizer["EndDate"]</label>
+            <input id="to" name="to" type="date" class="form-control" value="@Model.DefaultTo.ToString("yyyy-MM-dd")" required />
+        </div>
+    </div>
+    <div class="mb-3">
+        <label for="format" class="form-label">@SharedLocalizer["Format"]</label>
+        <select id="format" name="format" asp-items="Model.FormatOptions" class="form-select"></select>
+    </div>
+    <button type="submit" class="btn btn-primary">@SharedLocalizer["Download"]</button>
+</form>

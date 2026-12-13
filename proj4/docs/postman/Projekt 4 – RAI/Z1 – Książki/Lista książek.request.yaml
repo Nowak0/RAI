@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{baseUrl}}/books"
+method: GET
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test("status 200", () => pm.response.to.have.status(200));
+      pm.test("zawiera dodaną książkę", () => pm.expect(pm.response.json().map((book) => book.id)).to.include(pm.environment.get("bookId")));
+    language: text/javascript
+order: 2000

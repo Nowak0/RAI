@@ -1,0 +1,88 @@
+@page
+@model ProjectDefense.Web.Pages.Lecturer.Reservations.IndexModel
+@{
+    ViewData["Title"] = SharedLocalizer["Reservations_Title"];
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<form method="get" class="row g-2 align-items-end mb-3">
+    <div class="col-md-4">
+        <label asp-for="RoomId" class="form-label">@SharedLocalizer["Room"]</label>
+        <select asp-for="RoomId" asp-items="Model.RoomOptions" class="form-select">
+            <option value="">@SharedLocalizer["AllRooms"]</option>
+        </select>
+    </div>
+    <div class="col-md-3">
+        <label asp-for="Status" class="form-label">@SharedLocalizer["Status"]</label>
+        <select asp-for="Status" asp-items="Model.StatusOptions" class="form-select"></select>
+    </div>
+    <div class="col-md-2">
+        <button type="submit" class="btn btn-secondary w-100">@SharedLocalizer["Filter"]</button>
+    </div>
+</form>
+
+<table class="table table-sm table-striped align-middle">
+    <thead>
+        <tr>
+            <th>@SharedLocalizer["Room"]</th>
+            <th>@SharedLocalizer["Term"]</th>
+            <th>@SharedLocalizer["Lecturer"]</th>
+            <th>@SharedLocalizer["Student"]</th>
+            <th>@SharedLocalizer["Status"]</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var slot in Model.Slots)
+        {
+            var isPast = slot.StartTime <= Model.Now;
+            <tr class="@(isPast ? "text-muted" : "")">
+                <td>@slot.LecturerAvailability?.Room?.RoomNumber (@slot.LecturerAvailability?.Room?.Name)</td>
+                <td>@slot.StartTime.ToString("ddd") @slot.StartTime.ToString("d"), @slot.StartTime.ToString("HH:mm")–@slot.EndTime.ToString("HH:mm")</td>
+                <td>@slot.LecturerAvailability?.Lecturer?.FullName</td>
+                <td>
+                    @if (slot.Student is not null)
+                    {
+                        @slot.Student.FullName <small class="text-muted">(@slot.Student.Email)</small>
+                    }
+                </td>
+                <td>
+                    @if (isPast)
+                    {
+                        <span class="badge bg-secondary">@SharedLocalizer["Status_Past"]</span>
+                    }
+                    else if (slot.IsBlockedByLecturer)
+                    {
+                        <span class="badge bg-danger">@SharedLocalizer["Status_Blocked"]</span>
+                    }
+                    else if (slot.StudentId is not null)
+                    {
+                        <span class="badge bg-primary">@SharedLocalizer["Status_Reserved"]</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-success">@SharedLocalizer["Status_Free"]</span>
+                    }
+                </td>
+                <td class="text-end">
+                    @if (!isPast && slot.StudentId is not null)
+                    {
+                        <a asp-page="./Move" asp-route-id="@slot.Id" class="btn btn-sm btn-outline-primary">@SharedLocalizer["MoveStudent"]</a>
+                        <form method="post" asp-page-handler="Cancel" asp-route-id="@slot.Id"
+                              asp-route-roomId="@Model.RoomId" asp-route-status="@Model.Status" class="d-inline">
+                            <button type="submit" class="btn btn-sm btn-warning">@SharedLocalizer["CancelReservation"]</button>
+                        </form>
+                    }
+                    @if (!isPast && slot.IsBlockedByLecturer)
+                    {
+                        <form method="post" asp-page-handler="Unblock" asp-route-id="@slot.Id"
+                              asp-route-roomId="@Model.RoomId" asp-route-status="@Model.Status" class="d-inline">
+                            <button type="submit" class="btn btn-sm btn-outline-success">@SharedLocalizer["Unblock"]</button>
+                        </form>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

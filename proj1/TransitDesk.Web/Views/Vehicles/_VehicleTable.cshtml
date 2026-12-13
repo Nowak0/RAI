@@ -1,0 +1,55 @@
+@model IReadOnlyList<TransitDesk.Core.Domain.Vehicle>
+
+@{
+    var watchedSideNumbers = Context.Session.GetObject<List<int>>(SessionKeys.Watchlist) ?? new List<int>();
+}
+
+@if (Model.Count == 0)
+{
+    <p class="text-muted">Brak pojazdów do wyświetlenia.</p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+        <tr>
+            <th>Nr boczny</th>
+            <th>Model</th>
+            <th>Zajezdnia</th>
+            <th>Trakcja</th>
+            <th>Rok produkcji</th>
+            <th>Pojemność</th>
+            <th>Niskopodłogowy</th>
+            <th>Status</th>
+            <th></th>
+        </tr>
+        </thead>
+        <tbody>
+        @foreach (var vehicle in Model)
+        {
+            <tr>
+                <td><a asp-controller="Vehicles" asp-action="Details" asp-route-sideNumber="@vehicle.SideNumber">@vehicle.SideNumber</a></td>
+                <td>@vehicle.ModelName</td>
+                <td>@vehicle.DepotName</td>
+                <td>@vehicle.TractionType.GetDisplayName()</td>
+                <td>@vehicle.ProductionYear</td>
+                <td>@vehicle.Capacity</td>
+                <td>@(vehicle.IsLowFloor ? "Tak" : "Nie")</td>
+                <td>@vehicle.ServiceStatus.GetDisplayName()</td>
+                <td>
+                    @if (watchedSideNumbers.Contains(vehicle.SideNumber))
+                    {
+                        <span class="badge bg-secondary">Obserwowany</span>
+                    }
+                    else
+                    {
+                        <form asp-controller="Vehicles" asp-action="AddVehicleToWatchlist" asp-route-sideNumber="@vehicle.SideNumber" method="post">
+                            <button type="submit" class="btn btn-sm btn-outline-primary">Obserwuj</button>
+                        </form>
+                    }
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>
+}

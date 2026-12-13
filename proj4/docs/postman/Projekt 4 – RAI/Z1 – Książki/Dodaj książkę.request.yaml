@@ -1,0 +1,32 @@
+$kind: http-request
+url: "{{baseUrl}}/books"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "author": "Stanisław Lem",
+      "title": "Cyberiada",
+      "price": 36.5,
+      "publisher": "Wydawnictwo Literackie",
+      "keywords": [
+        "Science Fiction",
+        "opowiadania"
+      ]
+    }
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test("status 201", () => pm.response.to.have.status(201));
+      pm.test("kształt książki", () => {
+        const book = pm.response.json();
+        pm.expect(book).to.have.all.keys("id", "author", "title", "price", "publisher", "keywords", "borrowedBy");
+      });
+      const book = pm.response.json();
+      pm.environment.set("bookId", book.id);
+      pm.test("słowa kluczowe znormalizowane", () => pm.expect(book.keywords).to.include("science-fiction"));
+      pm.test("nagłówek Location", () => pm.expect(pm.response.headers.get("Location")).to.eql("/books/" + book.id));
+    language: text/javascript
+order: 1000

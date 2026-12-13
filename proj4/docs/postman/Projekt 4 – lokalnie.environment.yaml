@@ -1,0 +1,12 @@
+name: Projekt 4 – lokalnie
+values:
+  - key: baseUrl
+    value: 'http://localhost:3000'
+  - key: odataUrl
+    value: 'http://localhost:5000/odata'
+  - key: corpusDir
+    value: data/corpus
+  - key: bookId
+    value: ''
+  - key: odataBookId
+    value: ''

@@ -1,0 +1,40 @@
+@page
+@model ProjectDefense.Web.Pages.Lecturer.Rooms.DeleteModel
+
+@{
+    ViewData["Title"] = SharedLocalizer["Rooms_Delete"];
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<h3>@SharedLocalizer["ConfirmDelete"]</h3>
+<div>
+    <h4>@SharedLocalizer["Room"]</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Room.Name)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Room.Name)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Room.RoomNumber)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Room.RoomNumber)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Room.WorkstationsCount)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Room.WorkstationsCount)
+        </dd>
+    </dl>
+    
+    <form method="post">
+        <input type="hidden" asp-for="Room.Id" />
+        <input type="submit" value="@SharedLocalizer["Delete"]" class="btn btn-danger" /> |
+        <a asp-page="./Index">@SharedLocalizer["BackToList"]</a>
+    </form>
+</div>

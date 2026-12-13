@@ -1,0 +1,31 @@
+{
+  "name": "biblioteka",
+  "version": "1.0.0",
+  "description": "Zadanie IV i V - logika biznesowej biblioteki na klasach JS oraz Babel",
+  "main": "src/biblioteka.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "mocha",
+    "babel:env": "babel src --out-dir src_env --presets=@babel/env",
+    "babel:ie11": "babel src --out-dir src_ie11 --config-file ./babel/ie11.json",
+    "babel:node12": "babel src --out-dir src_node12 --config-file ./babel/node12.json",
+    "babel:chrome": "babel src --out-dir src_chrome --config-file ./babel/chrome.json",
+    "babel:all": "npm run babel:env && npm run babel:ie11 && npm run babel:node12 && npm run babel:chrome && npm run babel:ie11-polyfill",
+    "babel:ie11-polyfill": "babel src --out-dir src_ie11_polyfill --config-file ./babel/ie11-polyfill.json"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@babel/cli": "^8.0.6",
+    "@babel/core": "^8.0.10",
+    "@babel/preset-env": "^8.0.7",
+    "babel-plugin-polyfill-corejs3": "^1.0.0",
+    "chai": "^6.3.0",
+    "mocha": "^12.0.3"
+  },
+  "dependencies": {
+    "core-js": "^3.51.0"
+  }
+}

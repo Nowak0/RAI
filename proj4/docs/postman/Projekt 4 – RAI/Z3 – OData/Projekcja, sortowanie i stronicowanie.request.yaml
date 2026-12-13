@@ -1,0 +1,18 @@
+$kind: http-request
+url: "{{odataUrl}}/Books?$select=Title,Price&$orderby=Price desc&$top=3&$skip=1"
+method: GET
+queryParams:
+  $select: Title,Price
+  $orderby: Price desc
+  $top: "3"
+  $skip: "1"
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test("status 200", () => pm.response.to.have.status(200));
+      const books = pm.response.json().value;
+      pm.test("co najwyżej 3 wyniki", () => pm.expect(books.length).to.be.at.most(3));
+      pm.test("tylko wybrane pola", () => books.forEach((book) => pm.expect(book).to.have.all.keys("Title", "Price")));
+      pm.test("malejąco po cenie", () => books.slice(1).forEach((book, index) => pm.expect(book.Price).to.be.at.most(books[index].Price)));
+    language: text/javascript
+order: 4000

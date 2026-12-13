@@ -1,0 +1,46 @@
+@page
+@model ProjectDefense.Web.Pages.Lecturer.Rooms.CreateModel
+
+@{
+    ViewData["Title"] = SharedLocalizer["Rooms_Create"];
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<h4>@SharedLocalizer["Room"]</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group mb-3">
+                <span class="text-danger">*</span>
+                <label asp-for="Room.Name" class="control-label"></label>
+                <input asp-for="Room.Name" class="form-control" />
+                <span asp-validation-for="Room.Name" class="text-danger"></span>
+            </div>
+            <div class="form-group mb-3">
+                <span class="text-danger">*</span>
+                <label asp-for="Room.RoomNumber" class="control-label"></label>
+                <input asp-for="Room.RoomNumber" class="form-control" />
+                <span asp-validation-for="Room.RoomNumber" class="text-danger"></span>
+            </div>
+            <div class="form-group mb-3">
+                <label asp-for="Room.WorkstationsCount" class="control-label"></label>
+                <input asp-for="Room.WorkstationsCount" class="form-control" />
+                <span asp-validation-for="Room.WorkstationsCount" class="text-danger"></span>
+            </div>
+            <div class="form-group mb-3">
+                <input type="submit" value="@SharedLocalizer["Create"]" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-page="Index">@SharedLocalizer["BackToList"]</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

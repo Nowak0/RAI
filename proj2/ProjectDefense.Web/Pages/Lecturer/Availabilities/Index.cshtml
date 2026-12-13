@@ -1,0 +1,39 @@
+@page
+@model ProjectDefense.Web.Pages.Lecturer.Availabilities.IndexModel
+@{
+    ViewData["Title"] = SharedLocalizer["Availabilities_Title"];
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<p>
+    <a asp-page="Create" class="btn btn-primary">@SharedLocalizer["Availability_Create"]</a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>@SharedLocalizer["Room"]</th>
+            <th>@SharedLocalizer["Lecturer"]</th>
+            <th>@SharedLocalizer["StartDate"]</th>
+            <th>@SharedLocalizer["EndDate"]</th>
+            <th>@SharedLocalizer["DailyStartTime"] – @SharedLocalizer["DailyEndTime"]</th>
+            <th>@SharedLocalizer["SlotDurationMinutes"]</th>
+            <th>@SharedLocalizer["SlotsCount"]</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var a in Model.Availabilities)
+        {
+            <tr>
+                <td>@a.Room?.RoomNumber (@a.Room?.Name)</td>
+                <td>@a.Lecturer?.FullName</td>
+                <td>@a.StartDate.ToString("d")</td>
+                <td>@a.EndDate.ToString("d")</td>
+                <td>@a.DailyStartTime.ToString("HH:mm") – @a.DailyEndTime.ToString("HH:mm")</td>
+                <td>@a.SlotDurationMinutes</td>
+                <td>@a.Slots.Count</td>
+            </tr>
+        }
+    </tbody>
+</table>

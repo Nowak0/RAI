@@ -1,0 +1,44 @@
+name: transitradar
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: TransitRadar.Api/Dockerfile
+    image: transitradar-api:latest
+    ports:
+      - "5081:8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      JwtAuthentication__Key: ${JWT_KEY:?Ustaw JWT_KEY w pliku .env (min. 32 znaki)}
+      JwtAuthentication__Issuer: https://localhost:7081/
+      JwtAuthentication__Audience: https://localhost:7081/
+      Cors__AllowedOrigins__0: http://localhost:5173
+    volumes:
+      - transitradar-data:/data
+    restart: unless-stopped
+
+  remote:
+    build:
+      context: ./transit-remote-vue
+    image: transitradar-remote-vue:latest
+    ports:
+      - "5001:80"
+    restart: unless-stopped
+
+  web:
+    build:
+      context: ./transit-radar-web
+      args:
+        VITE_API_URL: http://localhost:5081
+        VITE_RADAR_REMOTE_ENTRY: http://localhost:5001/remoteEntry.js
+    image: transitradar-web:latest
+    ports:
+      - "5173:80"
+    depends_on:
+      - api
+      - remote
+    restart: unless-stopped
+
+volumes:
+  transitradar-data:

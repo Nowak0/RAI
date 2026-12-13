@@ -1,0 +1,46 @@
+@model IncidentReportViewModel
+@{
+    ViewData["Title"] = "Zgłoszenie incydentu drogowego";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<form asp-controller="Incidents" asp-action="Create" method="post" enctype="multipart/form-data">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+    <div class="mb-3">
+        <label asp-for="LineNumber" class="form-label"></label>
+        <input asp-for="LineNumber" class="form-control" />
+        <span asp-validation-for="LineNumber" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="VehicleSideNumber" class="form-label"></label>
+        <input asp-for="VehicleSideNumber" class="form-control" />
+        <span asp-validation-for="VehicleSideNumber" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="OccurredAt" class="form-label"></label>
+        <input asp-for="OccurredAt" class="form-control" />
+        <span asp-validation-for="OccurredAt" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Description" class="form-label"></label>
+        <textarea asp-for="Description" class="form-control" rows="5"></textarea>
+        <span asp-validation-for="Description" class="text-danger"></span>
+    </div>
+    
+    <div class="mb-3">
+        <label for="attachmentFile" class="form-label">Załącznik (JPG, PNG lub PDF, maks. 5 MB)</label>
+        <input type="file" id="attachmentFile" name="attachmentFile" class="form-control" accept=".jpg,.jpeg,.png,.pdf" />
+        @Html.ValidationMessage("attachmentFile", new { @class = "text-danger" })
+    </div>
+    <button type="submit" class="btn btn-danger">Wyślij zgłoszenie</button>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script src="~/js/notInFutureValidation.js" asp-append-version="true"></script>
+}

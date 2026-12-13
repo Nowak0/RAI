@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{odataUrl}}/Books?$count=true"
+method: GET
+queryParams:
+  $count: "true"
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test("status 200", () => pm.response.to.have.status(200));
+      const body = pm.response.json();
+      pm.test("licznik zgodny z liczbą wyników", () => pm.expect(body["@odata.count"]).to.eql(body.value.length));
+      pm.environment.set("odataBookId", body.value[0].Id);
+    language: text/javascript
+order: 2000

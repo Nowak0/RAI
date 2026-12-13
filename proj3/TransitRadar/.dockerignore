@@ -1,0 +1,10 @@
+**/bin
+**/obj
+**/*.db
+**/*.db-shm
+**/*.db-wal
+**/cache
+transit-radar-web
+TransitRadar.Tests
+.idea
+.vs

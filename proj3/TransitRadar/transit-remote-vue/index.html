@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TransitRadar – mikrofrontend mapy (Vue)</title>
+    <style>
+      body { margin: 0; font-family: system-ui, sans-serif; background: #f1f5f9; }
+      header { padding: 8px 16px; background: #42b883; color: #fff; font-weight: 700; }
+      #app { height: calc(100vh - 80px); margin: 8px 16px; }
+      #standalone-status { padding: 0 16px; font-size: 13px; color: #475569; }
+    </style>
+  </head>
+  <body>
+    <header>transit-remote-vue · tryb samodzielny (remoteEntry.js wystawia ./mountRadarMap)</header>
+    <p id="standalone-status">Kliknij przystanek, aby zobaczyć zdarzenie wysłane do hosta.</p>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
